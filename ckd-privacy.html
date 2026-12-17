@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>隐私政策 · Parcel Tracker</title>
+<meta name="description" content="查快递扩展（Parcel Tracker）隐私政策：我们收集什么、如何使用与存储数据，以及你的权利。" />
+<style>
+  :root {
+    --bg: #f6f8fc;
+    --card: #ffffff;
+    --text: #101828;
+    --muted: #475467;
+    --sub: #98a2b3;
+    --line: #e5eaf3;
+    --brand: #2563eb;
+    --brand-soft: #eaf1ff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --text: #e8eef7;
+      --muted: #a9b4c4;
+      --sub: #7d8a9c;
+      --line: #262d38;
+      --brand: #8ab4ff;
+      --brand-soft: rgba(138,180,255,.14);
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", sans-serif;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 22px 64px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 34px 32px;
+    box-shadow: 0 18px 40px -28px rgba(16,24,40,.25);
+  }
+  .head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .mark {
+    width: 40px; height: 40px; border-radius: 11px; background: var(--brand);
+    color: #fff; display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 18px; flex-shrink: 0;
+  }
+  h1 { margin: 0; font-size: 24px; letter-spacing: -.2px; }
+  .sub { margin-top: 6px; font-size: 13px; color: var(--sub); }
+  .lang-btn {
+    border: 1px solid var(--line); background: var(--brand-soft); color: var(--brand);
+    border-radius: 999px; padding: 7px 15px; font-size: 13px; font-weight: 600;
+    cursor: pointer; font-family: inherit; white-space: nowrap;
+  }
+  .intro { margin-top: 22px; font-size: 14px; color: var(--muted); }
+  section { margin-top: 22px; }
+  h2 { margin: 0 0 8px; font-size: 15.5px; font-weight: 600; }
+  p { margin: 0; font-size: 14px; color: var(--muted); }
+  p + p { margin-top: 8px; }
+  .contact { margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--line); }
+  .contact a { color: var(--brand); text-decoration: none; }
+  .foot { margin-top: 20px; font-size: 12px; color: var(--sub); text-align: center; }
+  [data-lang] { display: none; }
+  body.lang-zh [data-lang="zh"], body.lang-en [data-lang="en"] { display: block; }
+</style>
+</head>
+<body class="lang-zh">
+  <div class="wrap">
+    <div class="card">
+      <div class="head">
+        <div class="brand">
+          <div class="mark">查</div>
+          <div>
+            <h1>隐私政策</h1>
+            <div class="sub">查快递 · 全球物流追踪（Parcel Tracker） · 生效日期 2026-12-06</div>
+          </div>
+        </div>
+        <button class="lang-btn" id="langBtn" type="button" aria-label="切换语言">English</button>
+      </div>
+
+      <!-- 中文 -->
+      <div data-lang="zh">
+        <p class="intro">本政策适用于「查快递 · 全球物流追踪」浏览器扩展（Chrome / Edge）与网站 kd.aixxt.com。</p>
+
+        <section>
+          <h2>1. 我们不收集什么</h2>
+          <p>不收集你的浏览记录，不读取你正在访问的网页内容，不获取你的位置，不收集通讯录或剪贴板内容，不投放广告，不做用户画像。</p>
+        </section>
+
+        <section>
+          <h2>2. 我们处理哪些数据</h2>
+          <p>① 你主动输入的快递单号；② 部分快递公司要求收件人手机号后 4 位用于校验，仅在本次查询中随单号发送；③ 你登录时填写的邮箱与密码，仅用于向 www.aixxt.com 验证身份并返回登录令牌。</p>
+        </section>
+
+        <section>
+          <h2>3. 数据用途</h2>
+          <p>向快递公司官方接口查询物流状态并展示；在你请求时翻译轨迹；在你登录后同步包裹与分类。</p>
+        </section>
+
+        <section>
+          <h2>4. 数据存储</h2>
+          <p>查询历史、包裹备注、分类、语言与主题设置保存在浏览器本地（chrome.storage.local）。登录后，包裹与分类可同步到你的 www.aixxt.com 账号，你可以随时在网页版删除。</p>
+        </section>
+
+        <section>
+          <h2>5. 数据共享</h2>
+          <p>除为完成查询而向快递公司接口提交单号外，不向任何第三方出售、出租或共享你的数据。</p>
+        </section>
+
+        <section>
+          <h2>6. 儿童</h2>
+          <p>本扩展不面向 13 岁以下儿童，也不会有意收集其信息。</p>
+        </section>
+
+        <section>
+          <h2>7. 你的权利</h2>
+          <p>可在扩展内清除历史，或在浏览器中移除扩展以删除全部本地数据；账号数据可在 www.aixxt.com 管理。</p>
+        </section>
+
+        <section class="contact">
+          <h2>8. 联系方式</h2>
+          <p>如有疑问，请联系 <a href="mailto:support@aixxt.com">support@aixxt.com</a>。</p>
+        </section>
+      </div>
+
+      <!-- English -->
+      <div data-lang="en">
+        <p class="intro">This policy applies to the “Parcel Tracker · Global Tracking” browser extension (Chrome / Edge) and the website kd.aixxt.com.</p>
+
+        <section>
+          <h2>1. What we do not collect</h2>
+          <p>We do not collect your browsing history, do not read the content of the pages you visit, do not access your location, do not collect contacts or clipboard content, do not show ads, and do not build user profiles.</p>
+        </section>
+
+        <section>
+          <h2>2. Data we process</h2>
+          <p>① The tracking number you enter; ② for some carriers, the last 4 digits of the recipient’s phone number for verification, sent only with that lookup; ③ the email and password you enter to sign in, used only to verify your identity with www.aixxt.com and return a sign-in token.</p>
+        </section>
+
+        <section>
+          <h2>3. How data is used</h2>
+          <p>To query carrier official APIs for the shipment status and show it to you; to translate the timeline when you ask; to sync your parcels and tags after you sign in.</p>
+        </section>
+
+        <section>
+          <h2>4. Data storage</h2>
+          <p>Your query history, parcel notes, tags, language and theme settings are stored locally in the browser (chrome.storage.local). After signing in, parcels and tags can sync to your www.aixxt.com account and can be deleted there at any time.</p>
+        </section>
+
+        <section>
+          <h2>5. Data sharing</h2>
+          <p>We do not sell, rent or share your data with any third party, except submitting the tracking number to carrier APIs to complete the lookup.</p>
+        </section>
+
+        <section>
+          <h2>6. Children</h2>
+          <p>This extension is not directed to children under 13, and we do not knowingly collect their information.</p>
+        </section>
+
+        <section>
+          <h2>7. Your rights</h2>
+          <p>You can clear history inside the extension, or remove the extension from the browser to delete all local data. Account data can be managed at www.aixxt.com.</p>
+        </section>
+
+        <section class="contact">
+          <h2>8. Contact</h2>
+          <p>For questions, contact <a href="mailto:support@aixxt.com">support@aixxt.com</a>.</p>
+        </section>
+      </div>
+    </div>
+
+    <div class="foot">kd.aixxt.com · Parcel Tracker</div>
+  </div>
+
+<script>
+  (function () {
+    var body = document.body;
+    var btn = document.getElementById('langBtn');
+    function setLang(lang) {
+      body.classList.remove('lang-zh', 'lang-en');
+      body.classList.add('lang-' + lang);
+      btn.textContent = lang === 'zh' ? 'English' : '中文';
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+      try { history.replaceState(null, '', '?lang=' + lang); } catch (e) {}
+    }
+    var q = new URLSearchParams(location.search).get('lang');
+    setLang(q === 'en' ? 'en' : 'zh');
+    btn.addEventListener('click', function () {
+      setLang(body.classList.contains('lang-zh') ? 'en' : 'zh');
+    });
+  })();
+</script>
+</body>
+</html>
